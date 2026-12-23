@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'" />
+    <title>桌面组件</title>
+    <link rel="stylesheet" href="local.css" />
+  </head>
+  <body class="setup-body">
+    <form id="form">
+      <h1>桌面组件设置</h1>
+      <label class="field">网页地址<input id="server" type="url" placeholder="https://" required spellcheck="false" autocomplete="off" /></label>
+      <label class="field">锁定并隐藏的快捷键<select id="hotkey"></select></label>
+      <label class="row"><input id="autostart" type="checkbox" />开机时自动启动</label>
+      <label class="row"><input id="pinned" type="checkbox" />保持在其他窗口之上</label>
+      <p id="msg" role="alert"></p>
+      <button class="primary" id="ok">保存并打开</button>
+      <p class="note">启动后默认锁定。折叠或锁定时，桌面上只有一个圆形图标。</p>
+    </form>
+    <script src="setup.js"></script>
+  </body>
+</html>

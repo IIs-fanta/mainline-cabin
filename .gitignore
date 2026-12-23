@@ -1,0 +1,11 @@
+node_modules/
+data/
+dist/
+release/
+desktop/dist/
+desktop/release/
+*.db
+*.db-*
+.env
+secret.key
+tests/artifacts/

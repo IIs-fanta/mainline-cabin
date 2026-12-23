@@ -1,0 +1,26 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; font: 15px/1.6 "PingFang SC", "MiSans", "Microsoft YaHei UI", sans-serif; color: #171a2c; user-select: none; color-scheme: light; }
+button, input, select { font: inherit; color: inherit; }
+/* 中性图标：没有文字、数字或状态提示 */
+.orb-body { background: transparent; }
+#orb { position: absolute; inset: 9px; border: 0; padding: 0; border-radius: 50%; cursor: pointer; background: radial-gradient(circle at 34% 24%, #ffffff, #c7cdea 52%, #7680a8 96%); box-shadow: inset 0 1px 1px rgb(255 255 255 / .9), inset 0 0 0 1px rgb(255 255 255 / .5), 0 5px 10px rgb(23 26 44 / .3); transition: transform .3s cubic-bezier(.34, 1.45, .64, 1); }
+#orb:hover { transform: scale(1.07); }
+#orb:active { transform: scale(.94); }
+#orb:focus-visible { outline: 2px solid #5b6cff; outline-offset: 2px; }
+#orb span { position: absolute; left: 24%; top: 12%; width: 34%; height: 20%; border-radius: 50%; background: rgb(255 255 255 / .8); filter: blur(3px); rotate: -24deg; }
+.primary { min-height: 46px; padding: 0 24px; border: 0; border-radius: 12px; font-weight: 600; color: #fff; background: linear-gradient(180deg, #6d7cff, #5063f6); box-shadow: 0 6px 16px -6px rgb(80 99 246 / .65); cursor: pointer; }
+.primary:disabled { opacity: .5; }
+.off-body main { position: fixed; inset: 8px; display: grid; align-content: center; justify-items: center; gap: 12px; border-radius: 24px; background: #f5f6fa; box-shadow: 0 0 0 1px rgb(23 26 44 / .08), 0 10px 26px -8px rgb(23 26 44 / .35); -webkit-app-region: drag; }
+.off-body button { -webkit-app-region: no-drag; }
+.off-body #fold { background: none; border: 0; color: #3f4fe0; min-height: 36px; cursor: pointer; }
+h1 { font-size: 21px; margin: 0; }
+p { margin: 0; color: #565d73; }
+.setup-body { background: radial-gradient(500px 300px at 0 0, #e9ebff, transparent 70%), #f5f6fa; }
+.setup-body form { display: grid; gap: 19px; padding: 32px 34px; }
+.field { display: grid; gap: 7px; font-weight: 600; color: #565d73; }
+.field input, .field select { min-height: 46px; padding: 0 15px; border: 1px solid #d5d9e4; border-radius: 12px; background: #fff; color: #171a2c; font-weight: 400; outline: none; }
+.field input:focus, .field select:focus { border-color: #5b6cff; box-shadow: 0 0 0 4px rgb(91 108 255 / .14); }
+.row { display: flex; align-items: center; gap: 11px; }
+.row input { width: 18px; height: 18px; accent-color: #5b6cff; margin: 0; }
+#msg { color: #d42a52; min-height: 1.6em; }
+.note { font-size: 13px; }

@@ -1,0 +1,5 @@
+body { margin: 0; min-height: 100dvh; display: grid; place-items: center; background: radial-gradient(800px 500px at 10% -10%, #e9ebff, transparent 60%), radial-gradient(700px 400px at 100% 0, #ffeee4, transparent 55%), #f5f6fa; color: #171a2c; font: 16px/1.7 "PingFang SC", "Microsoft YaHei UI", sans-serif; }
+main { display: grid; justify-items: center; gap: 14px; text-align: center; padding: 36px 30px; max-width: 22em; background: #fff; border: 1px solid #e6e8ef; border-radius: 28px; box-shadow: 0 28px 60px -16px rgb(23 26 44 / .25); margin: 24px; }
+h1 { margin: 8px 0 0; font-size: 1.4rem; }
+p { margin: 0; color: #565d73; }
+a { margin-top: 12px; padding: 11px 28px; border-radius: 12px; background: linear-gradient(180deg, #6d7cff, #5063f6); color: #fff; font-weight: 600; text-decoration: none; }

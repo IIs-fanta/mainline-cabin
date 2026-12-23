@@ -1,0 +1,20 @@
+{
+  "name": "mainline-cabin-desktop",
+  "productName": "Cabin Widget",
+  "version": "1.0.0",
+  "private": true,
+  "description": "桌面组件",
+  "author": "Mainline Cabin",
+  "main": "main.js",
+  "scripts": { "prepare-electron": "node node_modules/electron/install.js", "start": "electron .", "dist": "electron-builder --win nsis --x64" },
+  "devDependencies": { "electron": "45.8.2", "electron-builder": "26.18.0" },
+  "build": {
+    "appId": "cabin.desktop.widget",
+    "electronLanguages": ["zh-CN", "en-US"],
+    "directories": { "output": "release", "buildResources": "assets" },
+    "files": ["*.js", "*.html", "*.css", "assets/**", "package.json"],
+    "asar": true,
+    "win": { "target": "nsis", "icon": "assets/icon.ico", "artifactName": "cabin-widget-setup-${version}.${ext}" },
+    "nsis": { "oneClick": true, "perMachine": false, "language": "2052", "shortcutName": "桌面组件", "deleteAppDataOnUninstall": true, "runAfterFinish": true }
+  }
+}
